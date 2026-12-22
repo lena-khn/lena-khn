@@ -21,18 +21,18 @@ A newsroom workspace where every AI claim shows its evidence and an editor makes
       <p><a href="https://ask-a-philosopher-web.vercel.app">See it live</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/lena-khn/studyland"><img src="https://raw.githubusercontent.com/lena-khn/studyland/HEAD/docs/audit/screens-v2/01-landing-hero.jpg" alt="StudyLand landing page with a cheering panda on a stack of books" width="100%"></a>
-      <h3><a href="https://github.com/lena-khn/studyland">StudyLand</a></h3>
-      <p>A cozy study app where focus sessions earn points to build your own little world.</p>
-      <p><a href="https://studyland-beige.vercel.app">See it live</a></p>
+      <a href="https://lena-portfolio-rouge.vercel.app/work/the-strokes"><img src="images/the-strokes.jpg" alt="The Strokes Gallery home page with a painted plate of toast and egg" width="100%"></a>
+      <h3><a href="https://lena-portfolio-rouge.vercel.app/work/the-strokes">The Strokes</a></h3>
+      <p>A shop and gallery for a small studio that makes little things by hand, from clay magnets to paintings.</p>
+      <p><a href="https://lena-portfolio-rouge.vercel.app/work/the-strokes">Read the case study</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/lena-khn/ascend"><img src="https://raw.githubusercontent.com/lena-khn/ascend/HEAD/store/play-screens/overview.png" alt="Eight ASCEND app store screens" width="100%"></a>
-      <h3><a href="https://github.com/lena-khn/ascend">ASCEND</a></h3>
-      <p>A self-improvement app that turns daily habits into ranks, levels and challenges.</p>
-      <p><a href="https://ascend-website-wheat.vercel.app">See the launch site</a></p>
+      <a href="https://lena-portfolio-rouge.vercel.app/work/keel"><img src="images/keel.jpg" alt="Keel approval inbox beside its sign-in screen" width="100%"></a>
+      <h3><a href="https://lena-portfolio-rouge.vercel.app/work/keel">Keel</a></h3>
+      <p>An approval desk for an AI-run insurance brokerage: agents prepare the work, a person approves it.</p>
+      <p><a href="https://lena-portfolio-rouge.vercel.app/work/keel">Read the case study</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/lena-khn/trace-platform"><img src="https://raw.githubusercontent.com/lena-khn/trace-platform/HEAD/docs/screenshots/features.jpg" alt="Trace website: cards for subscriptions, alerts and savings" width="100%"></a>
